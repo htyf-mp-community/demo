@@ -1,0 +1,13 @@
+{
+  "type": "app",
+  "entry": "./src/index.tsx",
+  "version": "0.2.63",
+  "name": "bbplayer",
+  "appid": "htyfappd637cc92b1f86700c7cd572c0606ecde",
+  "rotate": "portrait",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_bbplayer/latest/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_bbplayer/latest/dist.dgz",
+  "projectname": "BBPlayer",
+  "icon": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_bbplayer/latest/icon.png",
+  "engines": "2.0.0"
+}

@@ -1,7 +1,7 @@
 {
   "type": "app",
   "entry": "./src/index.tsx",
-  "version": "0.4.27",
+  "version": "0.4.30",
   "name": "bbplayer",
   "appid": "htyfappd637cc92b1f86700c7cd572c0606ecde",
   "rotate": "portrait",

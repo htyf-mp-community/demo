@@ -1,0 +1,12 @@
+{
+  "type": "game",
+  "engine": "cocos",
+  "name": "逃出地下城 · Cocos 示例",
+  "version": "1.0.1",
+  "appid": "htyfapp60d3102d904162020f672c5a1ee5c0d9",
+  "engines": "2.0.0",
+  "rotate": "portrait",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-escape-dungeon-cocos/latest/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-escape-dungeon-cocos/latest/dist.[PLATFORM].dgz",
+  "projectname": "逃出地下城"
+}

@@ -2,7 +2,7 @@
   "type": "game",
   "engine": "cocos",
   "name": "糖果消消乐 · Cocos 示例",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "appid": "htyfapp9d2987e045137d1f9418006b624733b1",
   "engines": "2.0.0",
   "rotate": "portrait",

@@ -1,0 +1,11 @@
+{
+  "type": "game",
+  "engine": "cocos",
+  "appid": "cocos-breakout-demo",
+  "name": "激战突围 · Cocos 示例",
+  "version": "1.0.1",
+  "engines": "2.0.0",
+  "rotate": "portrait",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-breakout/latest/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-breakout/latest/dist.[PLATFORM].dgz"
+}

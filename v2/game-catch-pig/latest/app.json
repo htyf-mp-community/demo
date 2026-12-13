@@ -1,0 +1,11 @@
+{
+  "type": "game",
+  "engine": "cocos",
+  "appid": "cocos-catch-pig-demo",
+  "name": "抓小猪 · Cocos 示例",
+  "version": "1.0.0",
+  "engines": "2.0.0",
+  "rotate": "portrait",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-catch-pig/latest/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/game-catch-pig/latest/dist.[PLATFORM].dgz"
+}

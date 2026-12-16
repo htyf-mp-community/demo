@@ -10,14 +10,14 @@
       "version": "0.88.1",
       "nativeModule": false
     },
-    "@callstack/repack": {
-      "name": "@callstack/repack",
-      "version": "5.4.2",
-      "nativeModule": true
-    },
     "react-native": {
       "name": "react-native",
       "version": "0.88.1",
+      "nativeModule": true
+    },
+    "@callstack/repack": {
+      "name": "@callstack/repack",
+      "version": "5.4.2",
       "nativeModule": true
     },
     "@babel/runtime": {
@@ -85,9 +85,9 @@
       "version": "0.19.1",
       "nativeModule": false
     },
-    "memoize-one": {
-      "name": "memoize-one",
-      "version": "5.2.1",
+    "regenerator-runtime": {
+      "name": "regenerator-runtime",
+      "version": "0.13.11",
       "nativeModule": false
     },
     "nullthrows": {
@@ -95,14 +95,19 @@
       "version": "1.1.1",
       "nativeModule": false
     },
-    "regenerator-runtime": {
-      "name": "regenerator-runtime",
-      "version": "0.13.11",
-      "nativeModule": false
-    },
     "zustand": {
       "name": "zustand",
       "version": "5.0.14",
+      "nativeModule": false
+    },
+    "memoize-one": {
+      "name": "memoize-one",
+      "version": "5.2.1",
+      "nativeModule": false
+    },
+    "@material/material-color-utilities": {
+      "name": "@material/material-color-utilities",
+      "version": "0.3.0",
       "nativeModule": false
     },
     "react-native-video": {
@@ -115,19 +120,14 @@
       "version": "1.5.10",
       "nativeModule": false
     },
-    "@material/material-color-utilities": {
-      "name": "@material/material-color-utilities",
-      "version": "0.3.0",
+    "@react-native/asset-utils": {
+      "name": "@react-native/asset-utils",
+      "version": "0.88.1",
       "nativeModule": false
     },
     "ipaddr.js": {
       "name": "ipaddr.js",
       "version": "2.5.0",
-      "nativeModule": false
-    },
-    "@react-native/asset-utils": {
-      "name": "@react-native/asset-utils",
-      "version": "0.88.1",
       "nativeModule": false
     },
     "@react-navigation/native": {
@@ -145,6 +145,16 @@
       "version": "8.3.0",
       "nativeModule": false
     },
+    "@shopify/react-native-skia": {
+      "name": "@shopify/react-native-skia",
+      "version": "2.14.0",
+      "nativeModule": true
+    },
+    "tr46": {
+      "name": "tr46",
+      "version": "0.0.3",
+      "nativeModule": false
+    },
     "base64-js": {
       "name": "base64-js",
       "version": "1.5.1",
@@ -155,24 +165,14 @@
       "version": "3.6.20",
       "nativeModule": false
     },
-    "tr46": {
-      "name": "tr46",
-      "version": "0.0.3",
-      "nativeModule": false
+    "@react-native-clipboard/clipboard": {
+      "name": "@react-native-clipboard/clipboard",
+      "version": "1.16.3",
+      "nativeModule": true
     },
     "expo-crypto": {
       "name": "expo-crypto",
       "version": "58.0.7",
-      "nativeModule": true
-    },
-    "@shopify/react-native-skia": {
-      "name": "@shopify/react-native-skia",
-      "version": "2.14.0",
-      "nativeModule": true
-    },
-    "@react-native-clipboard/clipboard": {
-      "name": "@react-native-clipboard/clipboard",
-      "version": "1.16.3",
       "nativeModule": true
     },
     "@module-federation/runtime-core": {
@@ -190,14 +190,14 @@
       "version": "1.3.1",
       "nativeModule": false
     },
-    "querystringify": {
-      "name": "querystringify",
-      "version": "2.2.0",
-      "nativeModule": false
-    },
     "requires-port": {
       "name": "requires-port",
       "version": "1.0.0",
+      "nativeModule": false
+    },
+    "querystringify": {
+      "name": "querystringify",
+      "version": "2.2.0",
       "nativeModule": false
     },
     "@react-navigation/stack": {
@@ -210,14 +210,14 @@
       "version": "7.18.2",
       "nativeModule": false
     },
-    "@htyf-mp/js-sdk": {
-      "name": "@htyf-mp/js-sdk",
-      "version": "0.2.28",
-      "nativeModule": false
-    },
     "@xmldom/xmldom": {
       "name": "@xmldom/xmldom",
       "version": "0.8.11",
+      "nativeModule": false
+    },
+    "@htyf-mp/js-sdk": {
+      "name": "@htyf-mp/js-sdk",
+      "version": "0.2.28",
       "nativeModule": false
     },
     "@react-native/normalize-colors": {
@@ -225,9 +225,19 @@
       "version": "0.88.1",
       "nativeModule": false
     },
+    "@dr.pogodin/react-native-fs": {
+      "name": "@dr.pogodin/react-native-fs",
+      "version": "2.41.0",
+      "nativeModule": true
+    },
     "react-native-nitro-modules": {
       "name": "react-native-nitro-modules",
       "version": "0.37.1",
+      "nativeModule": true
+    },
+    "react-native-mmkv": {
+      "name": "react-native-mmkv",
+      "version": "4.3.2",
       "nativeModule": true
     },
     "react-native-worklets": {
@@ -240,16 +250,6 @@
       "version": "7.24.0",
       "nativeModule": false
     },
-    "@dr.pogodin/react-native-fs": {
-      "name": "@dr.pogodin/react-native-fs",
-      "version": "2.41.0",
-      "nativeModule": true
-    },
-    "react-native-mmkv": {
-      "name": "react-native-mmkv",
-      "version": "4.3.2",
-      "nativeModule": true
-    },
     "stacktrace-parser": {
       "name": "stacktrace-parser",
       "version": "0.1.11",
@@ -260,9 +260,9 @@
       "version": "2.3.1",
       "nativeModule": false
     },
-    "use-latest-callback": {
-      "name": "use-latest-callback",
-      "version": "0.2.6",
+    "mux.js": {
+      "name": "mux.js",
+      "version": "6.3.0",
       "nativeModule": false
     },
     "scheduler": {
@@ -270,14 +270,14 @@
       "version": "0.28.0",
       "nativeModule": false
     },
-    "mux.js": {
-      "name": "mux.js",
-      "version": "6.3.0",
-      "nativeModule": false
+    "expo-modules-core": {
+      "name": "expo-modules-core",
+      "version": "58.0.29",
+      "nativeModule": true
     },
-    "@shopify/flash-list": {
-      "name": "@shopify/flash-list",
-      "version": "2.3.3",
+    "use-latest-callback": {
+      "name": "use-latest-callback",
+      "version": "0.2.6",
       "nativeModule": false
     },
     "@gorhom/portal": {
@@ -285,10 +285,10 @@
       "version": "1.0.14",
       "nativeModule": false
     },
-    "expo-modules-core": {
-      "name": "expo-modules-core",
-      "version": "58.0.29",
-      "nativeModule": true
+    "@shopify/flash-list": {
+      "name": "@shopify/flash-list",
+      "version": "2.3.3",
+      "nativeModule": false
     },
     "parse5": {
       "name": "parse5",
@@ -310,14 +310,14 @@
       "version": "0.3.2",
       "nativeModule": true
     },
+    "http-status-codes": {
+      "name": "http-status-codes",
+      "version": "2.3.0",
+      "nativeModule": false
+    },
     "@react-navigation/routers": {
       "name": "@react-navigation/routers",
       "version": "7.6.5",
-      "nativeModule": false
-    },
-    "@react-navigation/elements": {
-      "name": "@react-navigation/elements",
-      "version": "2.9.45",
       "nativeModule": false
     },
     "@react-native-documents/viewer": {
@@ -325,14 +325,14 @@
       "version": "4.0.2",
       "nativeModule": true
     },
-    "fast-deep-equal": {
-      "name": "fast-deep-equal",
-      "version": "3.1.3",
+    "@react-navigation/elements": {
+      "name": "@react-navigation/elements",
+      "version": "2.9.45",
       "nativeModule": false
     },
-    "http-status-codes": {
-      "name": "http-status-codes",
-      "version": "2.3.0",
+    "global": {
+      "name": "global",
+      "version": "4.4.0",
       "nativeModule": false
     },
     "graphemer": {
@@ -340,15 +340,15 @@
       "version": "1.4.0",
       "nativeModule": false
     },
+    "fast-deep-equal": {
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "nativeModule": false
+    },
     "expo-asset": {
       "name": "expo-asset",
       "version": "58.0.19",
       "nativeModule": true
-    },
-    "global": {
-      "name": "global",
-      "version": "4.4.0",
-      "nativeModule": false
     },
     "react-native-webview": {
       "name": "react-native-webview",
@@ -370,24 +370,24 @@
       "version": "58.0.16",
       "nativeModule": true
     },
-    "react-reconciler": {
-      "name": "react-reconciler",
-      "version": "0.31.0",
-      "nativeModule": false
-    },
-    "@kesha-antonov/react-native-background-downloader": {
-      "name": "@kesha-antonov/react-native-background-downloader",
-      "version": "4.7.0",
-      "nativeModule": true
-    },
     "expo-video": {
       "name": "expo-video",
       "version": "58.0.13",
       "nativeModule": true
     },
+    "react-reconciler": {
+      "name": "react-reconciler",
+      "version": "0.31.0",
+      "nativeModule": false
+    },
     "expo-brightness": {
       "name": "expo-brightness",
       "version": "58.0.2",
+      "nativeModule": true
+    },
+    "@kesha-antonov/react-native-background-downloader": {
+      "name": "@kesha-antonov/react-native-background-downloader",
+      "version": "4.7.0",
       "nativeModule": true
     },
     "color": {
@@ -395,14 +395,19 @@
       "version": "4.2.3",
       "nativeModule": false
     },
+    "semver": {
+      "name": "semver",
+      "version": "7.8.4",
+      "nativeModule": false
+    },
     "nanoid": {
       "name": "nanoid",
       "version": "3.3.20",
       "nativeModule": false
     },
-    "semver": {
-      "name": "semver",
-      "version": "7.8.4",
+    "use-sync-external-store": {
+      "name": "use-sync-external-store",
+      "version": "1.6.0",
       "nativeModule": false
     },
     "react-native-screens": {
@@ -410,19 +415,9 @@
       "version": "4.30.1",
       "nativeModule": true
     },
-    "use-sync-external-store": {
-      "name": "use-sync-external-store",
-      "version": "1.6.0",
-      "nativeModule": false
-    },
     "ieee754": {
       "name": "ieee754",
       "version": "1.2.1",
-      "nativeModule": false
-    },
-    "color-string": {
-      "name": "color-string",
-      "version": "1.9.1",
       "nativeModule": false
     },
     "color-convert": {
@@ -430,19 +425,24 @@
       "version": "2.0.1",
       "nativeModule": false
     },
+    "color-string": {
+      "name": "color-string",
+      "version": "1.9.1",
+      "nativeModule": false
+    },
     "expo-constants": {
       "name": "expo-constants",
       "version": "58.0.14",
       "nativeModule": true
     },
+    "@ungap/structured-clone": {
+      "name": "@ungap/structured-clone",
+      "version": "1.3.1",
+      "nativeModule": false
+    },
     "color-name": {
       "name": "color-name",
       "version": "1.1.4",
-      "nativeModule": false
-    },
-    "simple-swizzle": {
-      "name": "simple-swizzle",
-      "version": "0.2.4",
       "nativeModule": false
     },
     "warn-once": {
@@ -450,19 +450,19 @@
       "version": "0.1.1",
       "nativeModule": false
     },
-    "@ungap/structured-clone": {
-      "name": "@ungap/structured-clone",
-      "version": "1.3.1",
-      "nativeModule": false
-    },
-    "react-freeze": {
-      "name": "react-freeze",
-      "version": "1.0.4",
+    "simple-swizzle": {
+      "name": "simple-swizzle",
+      "version": "0.2.4",
       "nativeModule": false
     },
     "whatwg-url-minimum": {
       "name": "whatwg-url-minimum",
       "version": "0.2.0",
+      "nativeModule": false
+    },
+    "react-freeze": {
+      "name": "react-freeze",
+      "version": "1.0.4",
       "nativeModule": false
     },
     "ansi-styles": {

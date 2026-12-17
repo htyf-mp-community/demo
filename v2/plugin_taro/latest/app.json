@@ -4,7 +4,23 @@
   "engines": "2.0.0",
   "name": "Taro",
   "appid": "plugin_taro",
-  "version": "1.0.20",
+  "version": "1.0.21",
+  "envVersion": "release",
+  "extConfig": {
+    "miniProgramPrivacy": {
+      "name": "红糖 Taro 示例隐私说明",
+      "version": "10",
+      "content": "按需使用剪贴板、联系人、日历、相机、麦克风、相册、位置和 Wi-Fi。头像与昵称仅本页预览。订阅向服务提交模板选择、推送标识及设备凭证。设备通话提交设备或设备组标识和票据，读取并保存授权状态。实时通话提交凭证，互显昵称头像，确认后共享音视频。直播仅向确认的地址推流。授权后显示本地服务和地址。TCP 会访问所填的局域网设备或已配置的服务器，发送输入内容并读取响应。UDP 可绑定本地端口，接收数据报并向确认的目标发送内容。密码仅交系统，不留存。可拒绝并浏览，设备权限另申请，设置可管理。"
+    },
+    "miniProgramData": {
+      "experiments": {
+        "compact": true
+      },
+      "common": {
+        "catalog_message": "今日可取件"
+      }
+    }
+  },
   "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_taro/latest/app.json",
   "zipUrl": "https://raw.githubusercontent.com/htyf-mp-community/demo/main/v2/plugin_taro/latest/dist.[PLATFORM].dgz"
 }

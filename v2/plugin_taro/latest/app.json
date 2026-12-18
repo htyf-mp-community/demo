@@ -4,7 +4,7 @@
   "engines": "2.0.0",
   "name": "Taro",
   "appid": "plugin_taro",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "envVersion": "release",
   "extConfig": {
     "miniProgramPrivacy": {

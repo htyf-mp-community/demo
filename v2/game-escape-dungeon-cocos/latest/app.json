@@ -2,7 +2,7 @@
   "type": "game",
   "engine": "cocos",
   "name": "逃出地下城 · Cocos 示例",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "appid": "htyfapp60d3102d904162020f672c5a1ee5c0d9",
   "engines": "2.0.0",
   "rotate": "portrait",
